@@ -1,0 +1,9 @@
+*.dcu
+*.exe
+*.dll
+*.~*
+*.identcache
+*.local
+__history/
+Win32/
+Win64/
